@@ -34,6 +34,10 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "supabaseUrl": "https://vzpwafxkhchisfrzznku.supabase.co",
+      "supabaseAnonKey": "sb_publishable_1dWleiQrilfePw0pbXc7Jw_b1-OQczz"
     }
   }
 }
